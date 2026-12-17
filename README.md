@@ -13,7 +13,7 @@ Student developer from India | Flutter | Mobile apps | AI-assisted building
 | 💰 **MoneyNest** | Offline-first money manager for Android and iOS. Separate Piggy Bank and Earnings balances rebuilt from history, profiles with their own locks, notes, PDF reports, whole-app backup and restore, in English, Hindi and Hinglish. | Active, source private |
 | 💊 **ShelfLife** | Offline Android app that keeps a household's medicines, watches their expiry dates and gives each one a safe disposal route, traced to CDSCO's 2025 guidance. | Public, built for hackathons |
 | 🩺 **BOL SEHAT** | Hindi voice-first health helper that prepares a Doctor Card. Runs in the browser, works offline. | Public and live, DSH Hacks V2 category prize |
-| 🛒 **Local business and school websites** | Clean, simple websites and branding for a family shop and a local school. | Built and handed over |
+| 🛒 **Local business and school websites** | Clean, simple websites and branding for a family shop and a local school. | Built and ready to hand over |
 | 🔬 **LAB-X** | A Class 10 science learning game. A real game, not a quiz. | Paused, back next year |
 | 🎙️ **Voice assistant** | A Jarvis-style voice assistant app. | Idea and planning |
 
